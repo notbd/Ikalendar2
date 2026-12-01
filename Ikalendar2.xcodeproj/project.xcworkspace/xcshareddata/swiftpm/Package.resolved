@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sparrowcode/AlertKit",
       "state" : {
-        "revision" : "3b73be8db5a7e7efaf474c6ed919f5a437d843c9",
-        "version" : "5.1.9"
+        "revision" : "a8fad65899649cf8baaea37956b08b06546a717e",
+        "version" : "6.0.0"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/notbd/SimpleHaptics",
       "state" : {
-        "revision" : "5639baa4d2fe458b1351e3f0c0f06b4176f9fe3e",
-        "version" : "0.2.0"
+        "revision" : "7ce1e171167a679d5d66dfb47c95cf4e1988a38b",
+        "version" : "0.3.2"
       }
     }
   ],
